@@ -62,7 +62,7 @@ Version terminal : `python cli_test.py`
 
 ## Captures d'écran
 
-![Interface](<Capture d'écran 2026-12-10 225139.png>)
+![Interface](<screenshots/interface.png>)
 
 ## Présentation du modèle LLM utilisé
 
